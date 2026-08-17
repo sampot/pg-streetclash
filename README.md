@@ -15,7 +15,7 @@
 npx vitest run
 ```
 
-封面：`node scripts/thumbnail.mjs`（需一次性 `npx canvas`）。
+封面：`python3 scripts/thumbnail.py`（一次性 Pillow）。
 
 ## 署名
 
