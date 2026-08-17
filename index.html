@@ -1,1 +1,73 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090b18"><meta name="description" content="選擇拳手，在霓虹騎樓打完三戰兩勝；修練模式可自由熟悉連招。"><title>騎樓格鬥誌</title><link rel="stylesheet" href="./styles.css"></head><body><main><header class="top"><div><p class="eyebrow">街機格鬥</p><h1>騎樓格鬥誌</h1></div><button id="sound" class="sound" type="button" aria-pressed="true">♪ 音樂開</button></header><section id="lobby" class="panel"><img class="lobby-art" src="./assets/images/cover.png" alt=""><p class="blurb">選擇拳手，在霓虹騎樓打完三戰兩勝；修練模式可自由熟悉連招。</p><div class="options"><label>模式<select id="mode"><option value="versus">三戰兩勝</option><option value="training">修練模式</option></select></label><label>拳手<select id="character"><option value="jie">阿傑・均衡</option><option value="mei">小梅・迅捷</option></select></label></div><button id="start" class="primary" type="button">開始挑戰</button><p class="meta">本機最佳 <strong id="best">0</strong> · <a href="./ATTRIBUTION.md">素材署名</a></p></section><section id="game" hidden><div class="gamebar"><span id="badge" class="badge">進行中</span><p id="hud"></p></div><div class="stage-wrap"><canvas id="stage" width="800" height="450" aria-label="騎樓格鬥誌遊戲畫面"></canvas></div><p id="message" class="message" aria-live="polite"></p><div id="controls" class="controls" aria-label="遊戲控制"></div></section></main><script type="module" src="./app.js"></script></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090b18" />
+    <meta name="description" content="霓虹騎樓上的多角色即時格鬥：街機闖關、三戰兩勝、修練模式。" />
+    <title>騎樓格鬥誌</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="top">
+        <div>
+          <p class="eyebrow">街機格鬥</p>
+          <h1>騎樓格鬥誌</h1>
+        </div>
+        <button id="sound" class="sound" type="button" aria-pressed="true">♪ 音樂開</button>
+      </header>
+
+      <p id="toast" class="toast" hidden role="status"></p>
+
+      <section id="lobby" class="panel">
+        <p class="blurb">
+          在霓虹騎樓以即時操控對決！左摇杆／方向鍵移動，拳踢絕招組合連擊。含街機三關、三戰兩勝、修練模式。
+        </p>
+        <div class="options">
+          <label
+            >模式
+            <select id="mode">
+              <option value="arcade">街機闖關</option>
+              <option value="versus">三戰兩勝</option>
+              <option value="training">修練模式</option>
+            </select>
+          </label>
+          <label
+            >拳手
+            <select id="character">
+              <option value="jie">阿傑・均衡</option>
+              <option value="mei">小梅・迅捷</option>
+              <option value="qiang">阿強・剛猛</option>
+            </select>
+          </label>
+        </div>
+        <button id="start" class="primary" type="button">開始挑戰</button>
+        <p class="controls-hint">鍵盤：←→移動 · ↑跳 · J拳 K踢 L絕招 I防</p>
+        <p class="meta">本機最佳 <strong id="best">0</strong> · <a href="./ATTRIBUTION.md">素材署名</a></p>
+      </section>
+
+      <section id="game" hidden>
+        <div class="gamebar">
+          <span id="badge" class="badge" data-outcome="playing">進行中</span>
+          <p id="hud"></p>
+        </div>
+        <div class="stage-wrap">
+          <canvas id="stage" width="800" height="450" aria-label="騎樓格鬥即時對戰畫面"></canvas>
+          <div id="touch-root"></div>
+        </div>
+        <p id="message" class="message" aria-live="polite"></p>
+        <div id="end-panel" class="end-panel" hidden>
+          <h2 id="end-title">結果</h2>
+          <p id="end-body"></p>
+          <div class="end-actions">
+            <button id="btn-next" class="primary" type="button" hidden>下一關</button>
+            <button id="btn-retry" class="primary" type="button">再戰</button>
+            <button id="btn-lobby" type="button">回選單</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

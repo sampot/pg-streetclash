@@ -3,15 +3,17 @@
 本遊戲使用以下資源（即使 CC0 仍署名）：
 
 ## 美術
-- Kenney.nl packs（CC0）— 見 `assets/licenses/` 與 [game-assets/ATTRIBUTION.md](https://github.com/sampot/playgrounds/blob/main/game-assets/ATTRIBUTION.md)
-- 角色／圖示依類型取自 Toon Characters、Sports Pack、Pixel Platformer、Pixel Shmup、Playing Cards、Boardgame Pack、Food Kit、Fish Pack 等
+- **Kenney Toon Characters 1** — Kenney Vleugels — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) — https://kenney.nl/assets/toon-characters  
+  - 阿傑：`Male person` poses  
+  - 小梅：`Female person` poses  
+  - 阿強：`Robot` poses  
 
 ## 音效
-- Kenney UI Audio、Impact Sounds、Casino Audio、RPG Audio（CC0）
+- **Kenney Impact Sounds** — Kenney — CC0 — https://kenney.nl/assets/impact-sounds  
+- **Kenney UI Audio** — Kenney — CC0 — https://kenney.nl/assets/ui-audio  
+- **Kenney Digital Audio**（既有 hit／ok／soft／coin）— CC0  
 
 ## 音樂
-- Dylann Taylor — BLIPPY BITS（Loop）https://dylanntaylor.itch.io/blippy-bits
-- HydroGene — High Quality 16-bit RPG Music（部分策略／RPG 曲）https://hydrogene.itch.io/high-quality-16bit-music
+- **Not Jam — Critical Theme（Loopable）** — Not Jam — 見 itch 授權 — https://not-jam.itch.io/not-jam-music-pack  
 
-## 類型
-- 格鬥：多角色招式表、街機／對戰／修練。
+完整 pack 授權文本見 `assets/licenses/`。

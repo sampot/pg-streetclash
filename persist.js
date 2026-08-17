@@ -1,20 +1,22 @@
-const KEY = "/api/kv/pg-streetclash:progress";
+const KEY = "progress";
 
-export async function loadProgress(fetcher = fetch) {
+/** @param {typeof window.PG.kv} kv */
+export async function loadProgress(kv) {
   try {
-    const res = await fetcher(KEY);
-    if (!res.ok) return {};
-    const text = await res.text();
-    if (!text) return {};
-    return JSON.parse(text);
+    const raw = await kv.get(KEY);
+    if (!raw) return {};
+    return JSON.parse(raw);
   } catch {
     return {};
   }
 }
 
-export async function saveProgress(data, fetcher = fetch) {
+/** @param {typeof window.PG.kv} kv @param {object} data */
+export async function saveProgress(kv, data) {
   try {
-    await fetcher(KEY, { method: "PUT", body: JSON.stringify(data) });
-  } catch {}
+    await kv.put(KEY, JSON.stringify(data));
+  } catch {
+    /* degrade gracefully */
+  }
   return data;
 }
